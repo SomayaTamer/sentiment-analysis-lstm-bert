@@ -11,6 +11,7 @@
 <p align="center">
   A deep learning application that classifies tweets and text into Positive, Negative, and Neutral sentiments using three different neural network architectures.
 </p>
+---
 
 ## 📌 Table of Contents
 
