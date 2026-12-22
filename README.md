@@ -14,12 +14,6 @@
 
 ---
 
-## 🎥 Application Demo
-
-Watch the complete demonstration of the Sentiment Analysis application:
-
-[GitHub-generated video URL goes here]
-
 ## 📌 Table of Contents
 
 - [📖 Project Overview](#-project-overview)
