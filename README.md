@@ -1,18 +1,16 @@
 # 💬 Sentiment Analysis Using Deep Learning & Transformers
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.12-blue?logo=python](https://img.shields.io/badge/Python-3.12-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit)" />
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow)" />
-&#x20; \<img src="[https://img.shields.io/badge/PyTorch-Transformers-red?logo=pytorch](https://img.shields.io/badge/PyTorch-Transformers-red?logo=pytorch)" />
-&#x20; \<img src="[https://img.shields.io/badge/Task-Text%20Classification-purple](https://img.shields.io/badge/Task-Text%20Classification-purple)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python" />
+  <img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit" />
+  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow" />
+  <img src="https://img.shields.io/badge/PyTorch-Transformers-red?logo=pytorch" />
+  <img src="https://img.shields.io/badge/Task-Text%20Classification-purple" />
+</p>
 
-\<p align="center">
-&#x20; A deep learning application that classifies tweets and text into Positive, Negative, and Neutral sentiments using three different neural network architectures.
-\</p>
-
----
+<p align="center">
+  A deep learning application that classifies tweets and text into Positive, Negative, and Neutral sentiments using three different neural network architectures.
+</p>
 
 ## 📌 Table of Contents
 
