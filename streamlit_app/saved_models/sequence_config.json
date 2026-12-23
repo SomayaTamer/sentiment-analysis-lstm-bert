@@ -1,0 +1,7 @@
+{
+    "max_words": 20000,
+    "max_len": 100,
+    "padding": "post",
+    "truncating": "post",
+    "num_classes": 3
+}
